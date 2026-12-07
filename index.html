@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WORLD BS NEWS | Breaking News</title>
+
+<style>
+* { box-sizing:border-box; }
+
+body {
+    margin:0;
+    background:#101010;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+header {
+    background:#a00000;
+    padding:30px;
+    text-align:center;
+    border-bottom:5px solid #650000;
+}
+
+header h1 {
+    font-size:45px;
+    margin:0;
+    letter-spacing:3px;
+}
+
+header p { letter-spacing:3px; }
+
+nav {
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a {
+    color:white;
+    text-decoration:none;
+    margin:12px;
+    font-weight:bold;
+}
+
+nav a:hover { color:red; }
+
+.breaking {
+    background:red;
+    padding:15px;
+    text-align:center;
+    font-weight:bold;
+    animation:flash 1s infinite;
+}
+
+@keyframes flash {
+    50% { background:#650000; }
+}
+
+.ticker {
+    background:#222;
+    padding:12px;
+    text-align:center;
+    color:#ff5555;
+    font-weight:bold;
+}
+
+.container {
+    max-width:1100px;
+    margin:auto;
+    padding:25px;
+}
+
+h2 { color:#ff3939; }
+
+.hero {
+    background:linear-gradient(90deg,#450000,#151515);
+    padding:30px;
+    border-left:6px solid red;
+    margin-bottom:30px;
+}
+
+.hero h2 { font-size:35px; }
+
+.hero p {
+    color:#ddd;
+    line-height:1.8;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+}
+
+.card {
+    background:#202020;
+    border:1px solid #444;
+    padding:22px;
+    border-radius:5px;
+}
+
+.card h3 { color:#ff5555; }
+
+.card p {
+    color:#bbb;
+    line-height:1.7;
+}
+
+.tag {
+    background:#b00000;
+    padding:6px 10px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+button {
+    background:#c00000;
+    color:white;
+    border:0;
+    padding:13px 20px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover { background:red; }
+
+.stats {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin:25px 0;
+}
+
+.stat {
+    background:#222;
+    padding:20px;
+    text-align:center;
+    border-bottom:4px solid red;
+}
+
+.stat strong {
+    display:block;
+    font-size:28px;
+    color:red;
+}
+
+.stat span {
+    font-size:12px;
+    color:#aaa;
+}
+
+footer {
+    background:#080808;
+    padding:35px;
+    text-align:center;
+    color:#888;
+    line-height:2;
+}
+
+.disclaimer {
+    font-size:11px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>WORLD BS NEWS</h1>
+<p>THE NEWS NOBODY ASKED FOR</p>
+</header>
+
+<nav>
+<a href="index.html">HOME</a>
+<a href="#articles">ARTICLES</a>
+<a href="#about">ABOUT</a>
+</nav>
+
+<div class="breaking">
+🚨 BREAKING NEWS: THE SQUIRRELS ARE TAKING OVER 🚨
+</div>
+
+<div class="ticker">
+LIVE: DETROIT UNDER ATTACK • VERITY'S HOUSE OCCUPIED •
+GENERAL NUTTINGHAM ISSUES ULTIMATUM •
+HUMANITY IN PANIC
+</div>
+
+<div class="container">
+
+<div class="hero">
+<span class="tag">TOP STORY</span>
+
+<h2>THE WORLD IS FALLING APART: SQUIRRELS TAKE OVER DETROIT</h2>
+
+<p>
+Millions of squirrels have reportedly invaded Detroit,
+stormed Verity's house and established a new international
+government. General Nuttingham III has announced the
+beginning of a new world order.
+</p>
+
+<a href="https://squirrel-consumer.github.io/super-scarry-squirrel-articles/squirrels-taking-over-world.html">
+<button>READ FULL REPORT →</button>
+</a>
+</div>
+
+<h2 id="articles">📡 LATEST NEWS ARTICLES</h2>
+
+<div class="grid">
+
+<!-- ====================================== -->
+<!-- ARTICLE 1 - SQUIRREL TAKEOVER          -->
+<!-- ====================================== -->
+
+<div class="card">
+<span class="tag">BREAKING NEWS</span>
+<h3>🚨 Squirrels Are Taking Over The World</h3>
+
+<p>
+Detroit has reportedly fallen after millions of squirrels
+stormed Verity's house. General Nuttingham III has declared
+a new world empire.
+</p>
+
+<a href="https://squirrel-consumer.github.io/super-scarry-squirrel-articles/squirrels-taking-over-world.html">
+<button>READ ARTICLE →</button>
+</a>
+</div>
+
+<!-- ====================================== -->
+<!-- ADD NEW ARTICLES BELOW THIS LINE      -->
+<!--
+Copy this template for every new article:
+
+<div class="card">
+<span class="tag">BREAKING NEWS</span>
+<h3>YOUR ARTICLE TITLE HERE</h3>
+<p>
+WRITE YOUR ARTICLE DESCRIPTION HERE.
+</p>
+<a href="YOUR-ARTICLE-URL-HERE">
+<button>READ ARTICLE →</button>
+</a>
+</div>
+
+Example:
+
+<div class="card">
+<span class="tag">URGENT</span>
+<h3>Ohio Has Officially Disappeared</h3>
+<p>
+Scientists are investigating reports that Ohio
+has been replaced by one enormous oak tree.
+</p>
+<a href="YOUR-NEW-ARTICLE-URL">
+<button>READ ARTICLE →</button>
+</a>
+</div>
+
+IMPORTANT:
+1. Replace the title.
+2. Replace the description.
+3. Replace the URL.
+4. Remove the HTML comment markers around your new card.
+
+====================================== -->
+
+</div>
+
+<h2>📊 CURRENT GLOBAL STATUS</h2>
+
+<div class="stats">
+
+<div class="stat">
+<strong>900M</strong>
+<span>FAKE SQUIRREL SOLDIERS</span>
+</div>
+
+<div class="stat">
+<strong>47</strong>
+<span>COUNTRIES CLAIMED</span>
+</div>
+
+<div class="stat">
+<strong>0</strong>
+<span>ACORNS AVAILABLE</span>
+</div>
+
+<div class="stat">
+<strong>100%</strong>
+<span>HUMAN CONFUSION</span>
+</div>
+
+</div>
+
+<div class="hero" id="about">
+<h2>ABOUT WORLD BS NEWS</h2>
+<p>
+Welcome to World BS News, the world's leading source
+of completely unnecessary fictional disasters,
+questionable statistics, imaginary government scandals
+and squirrel-related international emergencies.
+</p>
+
+<p>
+Our dedicated team of highly unqualified journalists
+works around the clock to bring you news that nobody
+requested and absolutely nobody can verify.
+</p>
+
+<strong>WE REPORT. YOU QUESTION. WE MAKE MORE BS.</strong>
+</div>
+
+</div>
+
+<footer>
+<h2>WORLD BS NEWS</h2>
+THE NEWS NOBODY ASKED FOR.
+<br>
+Established February 47th, 1842.
+<br>
+Detroit International Headquarters.
+
+<p class="disclaimer">
+All articles, stories, statistics and events are fictional
+satire created for entertainment purposes.
+</p>
+</footer>
+
+</body>
+</html>
